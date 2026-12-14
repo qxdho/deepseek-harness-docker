@@ -15,9 +15,9 @@ ARG NODE_IMAGE=node:24-bookworm-slim@sha256:c86ecead9e55a5210ac1727de38a4ca840bf
 
 # ── 阶段 1：安装 dsh 并预置 web-auth profile ────────────────────────────────
 FROM ${NODE_IMAGE} AS builder
-ARG DSH_VERSION=0.2.2-rc.1
+ARG DSH_VERSION=0.3.0-rc.2
 ARG PNPM_VERSION=11.7.0
-ARG DSH_WEB_AUTH_VERSION=0.1.14
+ARG DSH_WEB_AUTH_VERSION=0.1.18
 ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update \
